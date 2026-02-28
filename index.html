@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfil Profesional</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(rgba(13,59,102,0.85), rgba(13,59,102,0.85)),
+    url("https://images.unsplash.com/photo-1518779578993-ec3579fee39f");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    display:flex;
+    justify-content:center;
+    padding:50px 0;
+}
+
+.container{
+    width:1000px;
+    display:flex;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(6px);
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+    border-radius:15px;
+    overflow:hidden;
+    animation:fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:35%;
+    background:#0d3b66;
+    color:white;
+    padding:40px 30px;
+    text-align:center;
+}
+
+.profile-image{
+    width:190px;
+    height:190px;
+    object-fit:cover;
+    object-position:center 35%;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+.name{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.career{
+    font-size:15px;
+    opacity:0.9;
+    margin-bottom:30px;
+}
+
+.sidebar h3{
+    margin-top:25px;
+    margin-bottom:10px;
+    font-size:16px;
+    border-bottom:1px solid rgba(255,255,255,0.4);
+    padding-bottom:5px;
+}
+
+.sidebar p, .sidebar li{
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+/* CONTENT */
+.content{
+    width:65%;
+    padding:50px;
+}
+
+.section{
+    margin-bottom:40px;
+}
+
+.section h2{
+    color:#0d3b66;
+    margin-bottom:15px;
+    border-left:5px solid #0d3b66;
+    padding-left:10px;
+}
+
+.section ul{
+    padding-left:20px;
+}
+
+.section li{
+    margin-bottom:8px;
+}
+
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#0d3b66;
+    color:white;
+    font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<img src="foto.png" class="profile-image">
+
+<div class="name">Amachuy Chocllu Max Willians</div>
+<div class="career">Ingeniería en Ciencias de la Computación</div>
+
+<h3>Contacto</h3>
+<p>Universidad San Francisco Xavier (USFX)</p>
+<p>amachuychocllumaxwillians@gmail.com</p>
+
+<h3>Idiomas</h3>
+<ul>
+<li>Español – Nativo</li>
+<li>Inglés – Básico / Intermedio</li>
+</ul>
+
+<h3>Habilidades</h3>
+<ul>
+<li>Pensamiento lógico</li>
+<li>Disciplina académica</li>
+<li>Adaptabilidad</li>
+</ul>
+
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<div class="section">
+<h2>Perfil Profesional</h2>
+<p>
+Estudiante de primer año de Ingeniería en Ciencias de la Computación con fuerte interés en el desarrollo tecnológico y la innovación digital. 
+Me encuentro en constante proceso de aprendizaje, enfocado en construir bases sólidas en programación y pensamiento lógico. 
+Busco desarrollar competencias técnicas y estratégicas que me permitan crecer profesionalmente en el sector tecnológico.
+</p>
+</div>
+
+<div class="section">
+<h2>Formación Académica</h2>
+<ul>
+<li>Bachiller en Humanidades – Unidad Educativa Domingo Savio</li>
+<li>Estudiante de 1er año en Ingeniería en Ciencias de la Computación</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Experiencia Profesional</h2>
+<ul>
+<li>Actualmente sin experiencia laboral formal.</li>
+<li>En proceso de formación con enfoque en desarrollo tecnológico.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Otros Cursos y Seminarios</h2>
+<ul>
+<li>Formación autodidacta en fundamentos de programación.</li>
+<li>Aprendizaje continuo mediante práctica independiente.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Motivo Profesional</h2>
+<p>
+Elegí Ingeniería en Ciencias de la Computación por su proyección laboral y el amplio campo de oportunidades que ofrece. 
+Más allá del mercado profesional, me interesa la capacidad que tiene la tecnología para optimizar procesos, resolver problemas complejos y generar impacto real en la sociedad digital actual.
+</p>
+</div>
+
+<div class="section">
+<h2>Referencias Personales</h2>
+<p>Disponibles a solicitud.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+Perfil Profesional – 2026
+</div>
+
+</body>
+</html>
